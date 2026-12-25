@@ -1,0 +1,37 @@
+# ===== Secrets =====
+*.env
+.env
+config.json
+*_secret*
+*_token*
+
+# ===== Downloaded PDFs (business data) =====
+downloads/
+*.pdf
+Figma_invoice/
+
+# ===== Browser session =====
+user_data/
+user_datanode/
+figma_browser_context/
+storage_state.json
+
+# ===== Node.js =====
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ===== OS =====
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# ===== Logs =====
+*.log

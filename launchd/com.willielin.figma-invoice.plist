@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.example.figma-invoice</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>~/figma-invoice-downloader/.venv/bin/python</string>
+    <string>~/figma-invoice-downloader/bot/fetch_invoice.py</string>
+    <string>--scheduled</string>
+  </array>
+  <!-- 每小時檢查一次；20 號前、或本月已抓到都會秒退，不開瀏覽器 -->
+  <key>StartInterval</key><integer>3600</integer>
+  <key>RunAtLoad</key><true/>
+  <key>StandardOutPath</key><string>~/figma-invoice-downloader/logs/figma-invoice.log</string>
+  <key>StandardErrorPath</key><string>~/figma-invoice-downloader/logs/figma-invoice.log</string>
+  <key>EnvironmentVariables</key>
+  <dict><key>PYTHONUNBUFFERED</key><string>1</string></dict>
+</dict>
+</plist>

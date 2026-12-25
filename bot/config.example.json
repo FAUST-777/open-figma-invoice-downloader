@@ -1,0 +1,8 @@
+{
+  "team_id": "YOUR_TEAM_ID",
+  "team_name": "[OP]-team",
+  "download_dir": "~/Documents/Figma_Invoices",
+  "release_day": 20,
+  "late_warning_days": 2,
+  "slack_webhook_url": "https://hooks.slack.com/services/XXX/YYY/ZZZ"
+}
